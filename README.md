@@ -32,14 +32,36 @@ Demonstrates automated data collection, reporting, and operational monitoring.
 
 Status: Planned
 
-## Technologies
+## Technical Skills
 
+### Automation & Productivity
 - Microsoft Power Automate
 - Microsoft SharePoint
 - Microsoft Lists
+- Zapier
+- Make.com
+- Microsoft 365
+
+### IT & Infrastructure
+- Windows environments
+- Networking and troubleshooting
+- Application support
+- AWS fundamentals
+- Cisco networking
+
+### Cybersecurity & IAM
+- SailPoint IdentityNow
+- Identity and access management
+- Role-based access control (RBAC)
+- Security monitoring
+- Vulnerability management
+- NIST security frameworks
+
+### Scripting & Data
+- Python fundamentals
+- SQL
 - Microsoft Excel
 - GitHub
-- Notion
 
 ## Project Approach
 
