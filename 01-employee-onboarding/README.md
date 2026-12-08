@@ -50,18 +50,29 @@ The workflow was tested using fictional employee records.
 | Approved employee onboarding | Status: In Progress | Passed |
 | Approved request creates IT tasks | Six tasks created | Passed |
 
-## 7. Current Limitations
+## 7. Screenshots
+
+### Approval Workflow
+![Successful approval workflow](screenshots/approval-workflow-success.png)
+
+### Employee Onboarding Tracker
+![Employee onboarding tracker](screenshots/employee-onboarding-tracker.png)
+
+### Automatically Created IT Tasks
+![IT onboarding tasks](screenshots/it-onboarding-tasks.png)
+
+## 8. Current Limitations
 
 Automatic completion tracking is not yet implemented. IT task completion currently requires manual status updates in the SharePoint list.
 
-## 8. Future Enhancements
+## 9. Future Enhancements
 
 - Automatically mark onboarding as completed when all six IT tasks are finished.
 - Add overdue task monitoring.
 - Improve employee and task record matching.
 - Add reporting and workflow performance metrics.
 
-## 9. Project Goals
+## 10. Project Goals
 
 Demonstrate practical skills in workflow automation, approval management, SharePoint integration, conditional logic, and business process improvement.
 
