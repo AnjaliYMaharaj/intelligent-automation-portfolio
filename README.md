@@ -15,22 +15,22 @@ My interests include:
 
 I enjoy finding ways to connect systems, simplify workflows, and improve how teams work.
 
-## Projects
+## Featured Projects
 
-### 1. Employee Onboarding Automation
-Automates manager approvals, onboarding task creation, and employee status tracking.
+### 1. [Employee Onboarding Automation](01-employee-onboarding/README.md)
+A workflow that automates manager approvals, employee onboarding task creation, and status tracking.
 
-Status: In Progress
+**Status:** In Progress
 
-### 2. IT Service Request Automation
-Streamlines IT request intake, prioritization, assignment, and resolution tracking.
+### 2. [IT Service Request Automation](02-it-service-requests/README.md)
+A proposed solution for IT request intake, prioritization, assignment, and resolution tracking.
 
-Status: Planned
+**Status:** Planned
 
-### 3. Automated Reporting System
-Demonstrates automated data collection, reporting, and operational monitoring.
+### 3. [Automated Reporting System](03-automated-reporting/README.md)
+A proposed solution for automated data collection, operational reporting, and overdue task monitoring.
 
-Status: Planned
+**Status:** Planned
 
 ## Technical Skills
 
