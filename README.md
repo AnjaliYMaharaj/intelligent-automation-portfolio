@@ -2,11 +2,18 @@
 
 Welcome! This portfolio showcases practical projects focused on workflow automation, systems integration, and operational efficiency.
 
-## About This Portfolio
+## About Me
 
-I am an IT professional interested in using automation to simplify business processes, connect systems, and reduce repetitive manual work.
+I am an IT professional with experience across enterprise technology operations, application support, cybersecurity, and business architecture.
 
-This portfolio demonstrates hands-on projects using Microsoft Power Automate, SharePoint, Microsoft Lists, and related technologies.
+My interests include:
+- Intelligent automation and workflow optimization
+- Systems integration and process improvement
+- IT operations and application support
+- Identity and access management
+- Automating repetitive business processes
+
+I enjoy finding ways to connect systems, simplify workflows, and improve how teams work.
 
 ## Projects
 
